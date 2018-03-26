@@ -63,7 +63,7 @@ args:
 
 * invokecontractoffline
 
-invoke contract api locally without broadcast to blockchain, and response gas used and api result
+invoke contract api locally without broadcast to blockchain, and response gas used, api result and contract balance changes
 
 ```
 args:
@@ -75,7 +75,7 @@ args:
 
 * registercontracttesting
 
-register contract locally in sandbox, without broadcast to blockchain. response gas used
+register contract locally in sandbox, without broadcast to blockchain. response gas used and contract balance changes
 
 ```
 args:
@@ -85,7 +85,7 @@ args:
 
 * upgradecontracttesting
 
-upgrade contract localling in sandbox, without broadcast to blockchain. response gas used
+upgrade contract localling in sandbox, without broadcast to blockchain. response gas used and contract balance changes
 
 ```
 args:
@@ -97,7 +97,7 @@ args:
 
 * deposittocontracttesting
 
-deposit to contract localling in sandbox, without broadcast to blockchain. response gas used
+deposit to contract localling in sandbox, without broadcast to blockchain. response gas used and contract balance changes
 
 ```
 args:
