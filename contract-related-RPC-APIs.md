@@ -10,7 +10,8 @@ gasPrice(uint32) default: 40
 gasLimit(uint32): max allowed gas count to use in this contract-related vout
 caller_address(string): must be same with address of first vin in this transaction
 
-OP_CREATE gasPrice gasLimit caller_address contractData version
+OP_CREATE gasPrice gasLimit caller_address contract_data version
+OP_CREATE_NATIVE gasPrice gasLimit caller_address template_name version
 OP_CALL gasPrice gasLimit caller_address contract_address api_name api_arg version
 OP_DEPOSIT_TO_CONTRACT gasPrice gasLimit caller_address contract_address amount memo
 OP_UPGRADE gasPrice gasLimit caller_address contract_address name description version
