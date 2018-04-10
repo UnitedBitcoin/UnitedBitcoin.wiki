@@ -84,6 +84,17 @@ args:
     contract_gpc_bytecode_hex(string)
 ```
 
+
+* registernativecontracttesting
+
+register native contract locally in sandbox, without broadcast to blockchain. response gas used and contract balance changes
+
+```
+args:
+    address
+    template_name
+```
+
 * upgradecontracttesting
 
 upgrade contract localling in sandbox, without broadcast to blockchain. response gas used and contract balance changes
