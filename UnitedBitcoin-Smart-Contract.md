@@ -6,7 +6,8 @@ TODO
 
 # Tools
 
-TODO
+* C#/.Net compiler for uvm [https://github.com/UnitedBitcoin/gsharpc](https://github.com/UnitedBitcoin/gsharpc)
+* Java and Kotlin compiler for uvm [https://github.com/UnitedBitcoin/gjavac](https://github.com/UnitedBitcoin/gjavac)
 
 # Usage
 
