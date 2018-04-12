@@ -20,7 +20,7 @@ You can clone the `contract`branch and build it from source manually, or downloa
 # Start the testnet node
 * cd to the directory where `ubcd-test` exists
 * Run `mkdir ./testdata`
-* Run `./ubcd-test -datadir=./testdata -rpcuser=user -rpcpassword=password -rpcport=60000 -rpcallowip=127.0.0.1/32 -port=18333 -testnet -contractprint`    If you want to run in daemon, just add argument `-daemon` to this command
+* Run `./ubcd-test -datadir=./testdata -rpcuser=user -rpcpassword=password -rpcport=60000 -rpcallowip=127.0.0.1/32 -port=18333 -testnet -txindex -contractprint`    If you want to run in daemon, just add argument `-daemon` to this command
 * Run these commands below to connect to seed nodes 
 
 ```
