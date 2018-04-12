@@ -14,7 +14,7 @@ apt install -y libdb4.8-dev libdb4.8++-dev
 ```
 
 # Get the testnet ubtc
-You can clone the `contract`branch and build it from source manually, or download the testnet program from the links:
+You can clone the `contract`branch and build it from source manually, or download the testnet program from the links(If you use Linux):
 [ubcd-test](http://p728vdxow.bkt.gdipper.com/ubcd-test) and [ubc-cli-test](http://p728vdxow.bkt.gdipper.com/ubc-cli-test)
 
 # Start the testnet node
