@@ -32,5 +32,5 @@ You can clone the `contract`branch and build it from source manually, or downloa
 * Now you joined the testnet of ubtc successfully.
 
 # Usage
-* If you want to the coins on testnet, you can visit [http://13.251.64.171:3000/](http://13.251.64.171:3000/) to request some coins on testnet
-* You can refer to the documentations in the wiki to test
+* If you want to get some coins on ubtc testnet, you can visit [http://13.251.64.171:3000/](http://13.251.64.171:3000/) to request some coins on testnet.
+* You can refer to the documentations in the wiki to test.
