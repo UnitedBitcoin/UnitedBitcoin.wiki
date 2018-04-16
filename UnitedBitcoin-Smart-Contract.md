@@ -1,8 +1,8 @@
 # Summary
 
-Currently UBTC's smart contract feature is under development(Don't use it in production mode now!!!), and the code is in the `contract` branch.
+Currently UBTC's smart contract feature is under development and beta test(Don't use it in production mode now!!!), and the code is in the `contract` branch.
 
-TODO
+> You can visit [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-public-beta-testnet-guideline](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-public-beta-testnet-guideline) to known more about it.
 
 # Tools
 
