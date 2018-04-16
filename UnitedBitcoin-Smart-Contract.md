@@ -6,17 +6,15 @@ TODO
 
 # Tools
 
-* C#/.Net compiler for uvm [https://github.com/UnitedBitcoin/gsharpc](https://github.com/UnitedBitcoin/gsharpc)
-* Java and Kotlin compiler for uvm [https://github.com/UnitedBitcoin/gjavac](https://github.com/UnitedBitcoin/gjavac)
+* C#/.Net compiler for uvm [gsharpc](https://github.com/UnitedBitcoin/gsharpc)
+* Java and Kotlin compiler for uvm [gjavac](https://github.com/UnitedBitcoin/gjavac)
 
 # Usage
 
-TODO
+* use [gsharpc](https://github.com/UnitedBitcoin/gsharpc) or [gjavac](https://github.com/UnitedBitcoin/gjavac) to write and generate contract file
+* register contract to ubtc chain(Refer to link [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/contract-related-RPC-APIs](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/contract-related-RPC-APIs) to use the RPC service)
+* invoke contract api of invoke contract api offline(difference between them is that invoking contract offline will not send transaction to chain net)
 
 # IDE
-
-TODO
-
-# Implementation
 
 TODO
