@@ -8,10 +8,11 @@ Implementing Lightning Network and Smart Contract functionality on top of the Bi
 
 UnitedBitcoin’ s smart contract system is a newly developed technology showcasing the capabilities of the development team. The number of teams around the world that can independently develop virtual machines for smart contracts is limited.
 
+Having said that, Bitcoin has the advantages of being globally recognized for their stable monetary system, and having the first mover advantage, a position which a fork cannot easily overturn. However, looking at its business model, UnitedBitcoin has a chance to make a difference.
+
+
 > ubtc with smart contract in the testing phase. If you want to test it, you can refer to these links:
 
 * [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-public-beta-testnet-guideline](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-public-beta-testnet-guideline)
 
 * [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/UnitedBitcoin-Smart-Contract](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/UnitedBitcoin-Smart-Contract)
-
-Having said that, Bitcoin has the advantages of being globally recognized for their stable monetary system, and having the first mover advantage, a position which a fork cannot easily overturn. However, looking at its business model, UnitedBitcoin has a chance to make a difference.
