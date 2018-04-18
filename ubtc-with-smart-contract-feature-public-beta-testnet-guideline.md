@@ -22,6 +22,8 @@ apt install -y libdb4.8-dev libdb4.8++-dev
 You can clone the `contract`branch and build it from source manually, or download the testnet program from the links(If you use Linux):
 [ubcd-test](http://p728vdxow.bkt.gdipper.com/ubcd-test) and [ubc-cli-test](http://p728vdxow.bkt.gdipper.com/ubc-cli-test)
 
+You can refer to link [How-to-build-ubtc-contract-local-testnet](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/How-to-build-ubtc-contract-local-testnet) to build the ubtc from source code by yourself.
+
 # Start the testnet node
 * cd to the directory where `ubcd-test` exists
 * Run `mkdir ./testdata`
