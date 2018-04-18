@@ -25,23 +25,13 @@ sudo make install
     apt-get install -y cmake libncurses5-dev libreadline-dev
 ```
 
-* Dockerfile
+* docker
 
-If you want use docker to build ubtc, then you can use this Dockerfile to build an image as ubtc development environment.
+If you want use docker to build ubtc, then you can use docker image `ubtc/ubtcdev:latest` as ubtc development environment.
 
+eg.
 ```
-FROM ubuntu:16.04
-
-RUN apt update -y
-RUN apt install -y software-properties-common
-RUN add-apt-repository -y ppa:bitcoin/bitcoin
-RUN apt-get update -y
-RUN apt-get install -y libboost1.58-all-dev libminiupnpc-dev libssl-dev libevent-dev libzmq3-dev libprotobuf-dev protobuf-compiler libqrencode-dev libtool build-essential bsdmainutils g++
-RUN apt-get install -y libdb4.8-dev libdb4.8++-dev --allow-unauthenticated
-RUN apt-get install -y autoconf make g++ pkg-config git
-RUN apt-get install -y cmake libncurses5-dev libreadline-dev
-RUN mkdir -p build && cd build && git clone https://github.com/UnitedBitcoin/fc.git && cd fc && git submodule update --init --recursive && cmake . && make && make install && cd ../..
-
+docker run -ti ubtc/ubtcdev:latest /bin/bash
 ```
 
 * build ubtc
