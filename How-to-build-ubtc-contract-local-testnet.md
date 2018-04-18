@@ -3,10 +3,10 @@ this document is build steps on ubuntu 16.04
 * you need install `git` first and install lib [https://github.com/cryptonomex/fc](https://github.com/cryptonomex/fc)
 
 ```
-sudo -s
-apt-get install -y git cmake libncurses5-dev libreadline-dev
+sudo apt-get install -y git cmake libncurses5-dev libreadline-dev
 git clone https://github.com/cryptonomex/fc.git
 cd fc
+git submodule update --init --recursive
 cmake .
 make
 sudo make install
