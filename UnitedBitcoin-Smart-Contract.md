@@ -18,3 +18,10 @@ Currently UBTC's smart contract feature is under development and beta test(Don't
 # IDE
 
 TODO
+
+# Example of smart contracts on ubtc
+
+* [Example of C# contract](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/Example-of-C%23-Smart-Contract)
+* [Example of Kotlin/Java contract](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/Example-of-Kotlin-Smart-Contract)
+* [token contract protocol](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/token-contract-protocol-version-1.0-based-on-ubtc)
+* [DGP contract of ubtc](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/DGP(Decentralized-Governance-Protocol)-contract-of-ubtc)
