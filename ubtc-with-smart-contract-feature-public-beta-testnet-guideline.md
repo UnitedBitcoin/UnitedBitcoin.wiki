@@ -27,7 +27,7 @@ You can refer to link [How-to-build-ubtc-contract-local-testnet](https://github.
 # Start the testnet node
 * cd to the directory where `ubcd-test` exists
 * Run `mkdir ./testdata`
-* Run `./ubcd-test -datadir=./testdata -rpcuser=user -rpcpassword=password -rpcport=60000 -rpcallowip=127.0.0.1/32 -port=18333 -testnet -txindex -server -contractprint`    If you want to run in daemon, just add argument `-daemon` to this command
+* Run `./ubcd-test -datadir=./testdata -rpcuser=user -rpcpassword=password -rpcport=60000 -rpcallowip=127.0.0.1/32 -port=18333 -testnet -txindex -server -contractprint -rpcserialversion -prematurewitness`    If you want to run in daemon, just add argument `-daemon` to this command
 * Run these commands below to connect to seed nodes 
 
 ```
