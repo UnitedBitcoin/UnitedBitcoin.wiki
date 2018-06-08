@@ -146,3 +146,30 @@ args:
     txid(string)
 ```
 
+* getcontractstorage
+
+get contract storage value
+
+```
+args:
+    contract_address(string)
+    storage_name(string)
+```
+
+* createcontract
+
+create smart contract using current wallet's utxo, return signed transaction hex
+
+```
+args:
+    owner_address(string), bytecode_hex(string), gas_limit(int), gas_price(int, ubtc Satoshi), fee(decimal, UBTC)
+```
+
+* callcontract
+
+call smart contract using current wallet's utxo, return signed transaction hex
+
+```
+args:
+    caller_address(string), contract_address(string), api_name(string), api_arg(string), gas_limit(int), gas_price(int, ubtc Satoshi), fee(decimal, UBTC)
+```
