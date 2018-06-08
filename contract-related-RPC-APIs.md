@@ -5,7 +5,7 @@ You can add `-contractprint` argument to ubcd command arguments to allow contrac
 # contract-related scripts
 
 ```
-contract-version: 1.0
+contract-version(CScriptNum): 1
 gasPrice(uint32) default: 40
 gasLimit(uint32): max allowed gas count to use in this contract-related vout
 caller_address(string): must be same with address of first vin in this transaction
