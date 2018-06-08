@@ -9,6 +9,7 @@ contract-version(CScriptNum): 1
 gasPrice(uint32) default: 40
 gasLimit(uint32): max allowed gas count to use in this contract-related vout
 caller_address(string): must be same with address of first vin in this transaction
+api_arg(string): can't be empty string
 
 OP_CREATE gasPrice gasLimit caller_address contract_data version
 OP_CREATE_NATIVE gasPrice gasLimit caller_address template_name version
