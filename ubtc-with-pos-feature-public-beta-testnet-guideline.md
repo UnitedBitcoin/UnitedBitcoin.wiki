@@ -6,8 +6,8 @@ We have deployed a public beta testnet of ubtc, with pos feature.
 * The system we recommend is ubuntu 16.04 x64
 * If you use ubuntu, run these commands below to install dependencies
 
-> `apt update -y`
-`apt install -y software-properties-common`
+`apt update -y
+apt install -y software-properties-common`
 add-apt-repository -y ppa:bitcoin/bitcoin
 apt update -y
 apt install -y libboost1.58-all-dev libminiupnpc-dev libssl-dev libevent-dev libzmq3-dev
