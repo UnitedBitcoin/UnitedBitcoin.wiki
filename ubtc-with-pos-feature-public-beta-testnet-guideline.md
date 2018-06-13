@@ -18,11 +18,13 @@ You can clone the contractbranch and build it from source manually, or download 
 # Start the testnet node with pos function
 * cd to the directory where ubcd-test exists
 * Run mkdir ./testdata
-* Run `./ubcd-test -datadir=./testdata -rpcuser=user -rpcpassword=password -rpcport=60000 -rpcallowip=127.0.0.1/32 -port=18333 -testnet -txindex -server -staking `,If you want to run in daemon, just add argument `-daemon` to this command
+* Run `./ubcd-test -datadir=./testdata -rpcuser=user -rpcpassword=password -rpcport=60000 -rpcallowip=127.0.0.1/32 -port=18333 -testnet -txindex -server -staking`,If you want to run in daemon, just add argument `-daemon` to this command
 * Run these commands below to connect to seed nodes
-```./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.251.64.171:18333 add`
-./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.209.29.62:18333 add`
-`./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 18.182.0.202:18333 add```
+```
+./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.251.64.171:18333 add
+./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.209.29.62:18333 add
+./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 18.182.0.202:18333 add
+```
 * Wait some minutes to sync chain data from the ubtc testnet. and you can `./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 getblockcount` to the the current block count of you node
 * Now you joined the testnet of ubtc successfully.
 # Usage
