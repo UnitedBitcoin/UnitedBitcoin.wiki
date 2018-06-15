@@ -123,7 +123,7 @@ You can see that there is a contract-related vout type in the vout above, and yo
 The contract-related vout type has the following:
 ```
 "createnativecontract"                   creates a native contract
-"createcontract"                         create a contract(both createnativecontract and createcontract are smart contract create vout type)
+"createcontract"                         create a contract
 "upgradecontract"                        upgrade contract
 "callcontract"                           call contract
 "deposit_to_contract"                    recharge to contract
