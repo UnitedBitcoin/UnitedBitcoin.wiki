@@ -83,4 +83,24 @@ You can also fetch contract related params from vout script. There are more deta
 
 # Change in fee calculation formula
 
-TODO
+Bitcoin's transaction fee calculation formula is
+
+```
+when tx
+    is coinbase transaction  =>   fee = 0
+    else                     =>   fee = (sum value of vin outpoints) - (sum value of vout)
+```
+now ubtc's transaction fee calculation formula is 
+
+```
+when tx
+    is coinbase transaction  =>   fee = 0
+    is coinstake             =>   fee = 0
+    else                     =>   fee = (sum value of vin outpoints) + (sum of type "spend_contract_balance" vout's amount in scripts) - (sum value of vout) - (sum of type "deposit_to_contract" vout's amount in scripts)
+```
+
+# Gas and GasPrice
+
+there are gas and gas price in contract-related vout scripts. eg `version api_arg api_name contract_address caller_address gasLimit gasPrice OP_CALL ` is script template of type "callcontract" vout
+
+gasPrice's unit is ubtc satoshi, so it's a integer value.
