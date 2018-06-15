@@ -112,7 +112,7 @@ eg. create contract transaction
             "scriptPubKey": {
                 "asm": "1 bytecode_hex_here 5000 10 OP_CREATE", 
                 "hex": "transaction_hex_here", 
-                "type": "createcontract" // or "createnativecontract"
+                "type": "createcontract"
             }
         }
     ]
