@@ -12,12 +12,12 @@ caller_address(string): must be same with address of first vin in this transacti
 api_arg(string): argument to invoke contract's api. api argument can't be empty string
 
 contract script template:
-version contract_data caller_address gasLimit gasPrice OP_CREATE 
-version template_name caller_address gasLimit gasPrice OP_CREATE_NATIVE 
-version api_arg api_name contract_address caller_address gasLimit gasPrice OP_CALL 
-version memo amount contract_address caller_address gasLimit gasPrice OP_DEPOSIT_TO_CONTRACT 
-version description name contract_address caller_address gasLimit gasPrice OP_UPGRADE 
-amount contract_address OP_SPEND 
+version contract_data caller_address gasLimit gasPrice OP_CREATE           (vout type: createcontract)
+version template_name caller_address gasLimit gasPrice OP_CREATE_NATIVE           (vout type: createnativecontract)
+version api_arg api_name contract_address caller_address gasLimit gasPrice OP_CALL          (vout type: callcontract)
+version memo amount contract_address caller_address gasLimit gasPrice OP_DEPOSIT_TO_CONTRACT     (vout type: deposit_to_contract)
+version description name contract_address caller_address gasLimit gasPrice OP_UPGRADE           (vout type: upgradecontract)
+amount contract_address OP_SPEND                                (vout type: spend_contract_balance)
 
 ```
 
