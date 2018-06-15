@@ -1,5 +1,9 @@
 Most of ubtc's transaction structure is similar to Bitcoin, except for a few more vout script templates and more coinstake transactions.
 
+# Block version
+
+TODO
+
 # Coinstake transaction
 
 TODO
