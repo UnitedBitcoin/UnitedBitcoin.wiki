@@ -4,8 +4,8 @@ Most of ubtc's transaction structure is similar to Bitcoin, except for a few mor
 
 * add 2 version define:
 ```
-pow:0x02000000
-pos:0x01000000
+pow: 0x02000000
+pos: 0x01000000
 ```
 * So after you upgrade the ubtc wallet version,version(hex) of new block will be '22000000' or '21000000'
 * If you own a miner pool,the pool can call rpc interface 'getblocktemplate',if your pool use the block version in the response,it is ok;if your pool confirm the block version itself,please execute operator 'pool block verion | 22000000'
