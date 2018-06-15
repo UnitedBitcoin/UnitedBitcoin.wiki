@@ -2,11 +2,63 @@ Most of ubtc's transaction structure is similar to Bitcoin, except for a few mor
 
 # Block version
 
-TODO
+* add 2 version define:
+```
+pow:0x02000000
+pos:0x01000000
+```
+* So after you upgrade the ubtc wallet version,version(hex) of new block will be '22000000' or '21000000'
+* If you own a miner pool,the pool can call rpc interface 'getblocktemplate',if your pool use the block version in the response,it is ok;if your pool confirm the block version itself,please execute operator 'pool block verion | 22000000'
 
 # Coinstake transaction
 
-TODO
+* Coinstake tx must be the second tx of a block,and its vin.size must be 1,vout.size must be 2,the first vout must be null;the structure of coinstake like below:
+```
+{
+      "txid": "7fe69de4ec9065aa1771ae7523abf08aa9099c336a621a47d5007bc99d456d3b",
+      "hash": "7fe69de4ec9065aa1771ae7523abf08aa9099c336a621a47d5007bc99d456d3b",
+      "version": 2,
+      "size": 92,
+      "vsize": 92,
+      "locktime": 0,
+      "vin": [
+        {
+          "txid": "05aeb5167726183fe50dac60306980a8a66a74c60b6fddb88ac67a209e22d0d3",
+          "vout": 0,
+          "scriptSig": {
+            "asm": "",
+            "hex": ""
+          },
+          "sequence": 4294967295
+        }
+      ],
+      "vout": [
+        {
+          "value": 0.00000000,
+          "n": 0,
+          "scriptPubKey": {
+            "asm": "",
+            "hex": "",
+            "type": "nonstandard"
+          }
+        },
+        {
+          "value": 50.00000000,
+          "n": 1,
+          "scriptPubKey": {
+            "asm": "OP_HASH160 ca0a9f81c376cf9e5445a18fef48362b371496b9 OP_EQUAL",
+            "hex": "a914ca0a9f81c376cf9e5445a18fef48362b371496b987",
+            "reqSigs": 1,
+            "type": "scripthash",
+            "addresses": [
+              "2NBfXD8wpmLyVqNpnxPqAqn8g5DN6fQRbdk"
+            ]
+          }
+        }
+      ],
+      "hex": "0200000001d3d0229e207ac68ab8dd6f0bc6746aa6a880693060ac0de53f18267716b5ae050000000000ffffffff0200000000000000000000f2052a0100000017a914ca0a9f81c376cf9e5445a18fef48362b371496b98700000000"
+    }
+```
 
 
 # Contract vout templates
