@@ -8,6 +8,7 @@ pow: 0x02000000
 pos: 0x01000000
 ```
 * If you own a miner pool,the pool can call rpc interface 'getblocktemplate',if your pool use the block version in the response,it is ok;if your pool confirm the block version itself,please execute operator 'pool block verion | 0x02000000'
+* If you want to determine whether a block is a POS block,you can check the result of 'block version & 0x01000000' whether is 1.
 
 # Coinstake transaction
 
