@@ -20,7 +20,7 @@ apt install -y libdb4.8-dev libdb4.8++-dev
 
 # Get the testnet ubtc
 You can clone the `contract`branch and build it from source manually, or download the testnet program from the links(If you use Linux):
-[ubcd-test](http://p728vdxow.bkt.gdipper.com/ubcd-test-v8) and [ubc-cli-test](http://p728vdxow.bkt.gdipper.com/ubc-cli-test-v8). Last updated on 2018.6.5, and program file names maybe need to be changed to ubcd-test and ubc-cli-test.
+[ubcd-test](http://p728vdxow.bkt.gdipper.com/ubcd-test-v9) and [ubc-cli-test](http://p728vdxow.bkt.gdipper.com/ubc-cli-test-v9). Last updated on 2018.6.5, and program file names maybe need to be changed to ubcd-test and ubc-cli-test.
 
 You can refer to link [How-to-build-ubtc-contract-local-testnet](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/How-to-build-ubtc-contract-local-testnet) to build the ubtc from source code by yourself.
 
@@ -31,9 +31,9 @@ You can refer to link [How-to-build-ubtc-contract-local-testnet](https://github.
 * Run these commands below to connect to seed nodes 
 
 ```
-./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.251.64.171:18333 add
-./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.209.29.62:18333 add
-./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 18.182.0.202:18333 add
+./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.251.64.171:18334 add
+./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.209.29.62:18334 add
+./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 18.182.0.202:18334 add
 ``` 
 * Wait some minutes to sync chain data from the ubtc testnet. and you can `./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 getblockcount` to the the current block count of you node
 * Now you joined the testnet of ubtc successfully.
