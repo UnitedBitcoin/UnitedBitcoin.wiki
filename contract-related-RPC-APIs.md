@@ -169,6 +169,18 @@ args:
     storage_name(string)
 ```
 
+* isrootstatehashnewer
+
+check whether current rootstatehash in contract storage service is newer then rootstatehash in best-block's blockrootstatehash
+
+* rollbacktoheight
+
+Dangerous api! rollback blockchain to specific height.
+
+* rollbackrootstatehash
+
+Dangerous api! rollback contract storage's current rootstatehash to specific rootstatehash in history
+
 * createcontract
 
 create smart contract using current wallet's utxo, return signed transaction hex
