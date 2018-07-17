@@ -43,7 +43,7 @@ args:
 
 * createrawtransaction(origin api changed)
 
-`createrawtransction` rpc api is changed to support contract transactions
+`createrawtransaction` rpc api is changed to support contract transactions
 
 ```
 args:
