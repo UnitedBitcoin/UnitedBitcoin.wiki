@@ -156,3 +156,23 @@ when tx
 there are gas and gas price in contract-related vout scripts. eg `version api_arg api_name contract_address caller_address gasLimit gasPrice OP_CALL ` is script template of type "callcontract" vout
 
 gasPrice's unit is ubtc satoshi, so it's a integer value.
+
+# getblocktemplate response
+
+getblocktemplate rpc is only be used in POW mining. 
+
+coinbase tx structure of block template from getblocktemplate is like:
+
+```
+vin: ... (like btc)
+vout: [
+{
+  value: reward value,
+  scriptPubKey: [OP_TRUE]
+},
+{
+  value: 0,
+  scriptPubKey: [rootstatehash, OP_ROOT_STATE_HASH]
+}
+]
+```
