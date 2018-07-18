@@ -190,7 +190,14 @@ vout: [
 
 POW miner pool should construct the new coinbase tx by only replace the first tx output.
 
-# How to get root_state_hash from block template
+# How to get coinbase and rootstatehash from block template
+
+There are "default_root_state_hash" and "allow_contract" properties in response of rpc getblocktemplate, with format like:
+
+```
+  "allow_contract": true,
+  "default_root_state_hash": "4063643337386238613335653764623466356636343562303833396130373635613661326637613064343338663565626432653638663036323633313832333034f9"
+```
 
 There are a "coinbase" property in response of rpc getblocktemplate, with format like:
 
