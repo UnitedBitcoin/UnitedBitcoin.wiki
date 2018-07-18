@@ -229,3 +229,12 @@ eg.
 and some other outputs(because of witness).
 
 You can find rootstatehash vout above with type "root_state_hash", and the rootstatehash value is the vout-script except for the ending byte 0xf9
+
+# How to construct coinbase tx with miner's scriptPubKeyIn
+
+refer to rpc `getcoinbase` in wiki [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/contract-related-RPC-APIs](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/contract-related-RPC-APIs)
+
+eg.
+```
+ubc-cli getcoinbase a9149ec68c9a8faec746c062d0cd1a9bc3d064822fb387 020000000001010000000000000000000000000000000000000000000000000000000000000000ffffffff0402840400ffffffff0300e1f5050000000001510000000000000000424063643337386238613335653764623466356636343562303833396130373635613661326637613064343338663565626432653638663036323633313832333034f90000000000000000266a24aa21a9ede2f61c3f71d1defd3fa999dfa36953755c690689799962b48bebd836974e8cf90120000000000000000000000000000000000000000000000000000000000000000000000000
+```
