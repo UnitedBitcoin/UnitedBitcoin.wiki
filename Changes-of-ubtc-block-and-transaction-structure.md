@@ -202,7 +202,7 @@ There are a "coinbase" property in response of rpc getblocktemplate, with format
   }
 ```
 
-You can use `decoderawtransaction` or decode manually to get detail of the coinbase tx.
+You can use `decoderawtransaction` rpc or decode manually to get detail of the coinbase tx.
 
 There are some vout in the coinbase, first is reward output. output of coinbase-vout(after contract fork height)
 
