@@ -161,7 +161,7 @@ gasPrice's unit is ubtc satoshi, so it's a integer value.
 
 getblocktemplate rpc is only be used in POW mining. 
 
-coinbase tx structure of block template from getblocktemplate is like:
+coinbase tx is in "coinbase" property of response from getblocktemplate, decoded tx structure looks like:
 
 ```
 vin: ... (like btc)
