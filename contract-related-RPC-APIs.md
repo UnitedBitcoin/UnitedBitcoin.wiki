@@ -206,4 +206,9 @@ construct new coinbase tx by scriptPubKeyIn and coinbase tx from getblocktemplat
 ```
 args:
     scriptPubKeyIn-hex(string), coinbase-tx-hex(string)
+
+return:
+    data: new-coinbase-tx-hex-string
+    txid: new-coinbase-txid
+    hash: new-coinbase-tx-hash
 ```
