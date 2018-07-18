@@ -62,6 +62,9 @@ pos: 0x01000000
     }
 ```
 
+# Start POS mining
+
+only utxos with coin age great than 4800 can be used to POS mine. If you want to start POS mining, you can add `-staking` argument to `ubcd` program.
 
 # Contract vout templates
 
