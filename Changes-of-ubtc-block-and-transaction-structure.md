@@ -173,7 +173,7 @@ Three new properties named "coinbase", "default_root_state_hash" and "allow_cont
 "default_root_state_hash": rootstatehash output script hex (simular to "default_witness_commitment")
 ```
 
-coinbase tx is in "coinbase" property of response from getblocktemplate, decoded tx structure looks like:
+"coinbase" property contain a pre-generated coinbase transaction with `rootstatehash` and `witness commitment` outputs (parameter `{"rules":["segwit"]}` required for `witness commitment` output), decoded tx structure looks like:
 
 ```
 vin: ... (like btc)
@@ -190,9 +190,9 @@ vout: [
 ]
 ```
 
-If use this pregenerated coinbase tx, POW mining pool should replace the first tx output.
+If use this pre-generated coinbase tx, POW mining pool should replace the first tx output.
 
-# How to get coinbase and rootstatehash from block template
+# How to get coinbase or rootstatehash from block template
 
 There are "default_root_state_hash" and "allow_contract" properties in response of rpc getblocktemplate, with format like:
 
@@ -201,9 +201,9 @@ There are "default_root_state_hash" and "allow_contract" properties in response 
   "default_root_state_hash": rootstatehash output script hex (simular to "default_witness_commitment")
 ```
 
-If a POW pool generates the coinbase transaction by itself, it just need to add `default_root_state_hash` as the second output of the coinbase tx (simular to adding `default_witness_commitment`).
+If a POW pool generates the coinbase transaction by itself, it just need to add `default_root_state_hash` as the second output of its coinbase tx (simular to adding `default_witness_commitment`).
 
-And, there are a pregenerated coinbase transaction in "coinbase" property, which format like:
+And, there are a pre-generated coinbase transaction in "coinbase" property, which format like:
 
 ```
 "coinbase": {
@@ -215,9 +215,9 @@ And, there are a pregenerated coinbase transaction in "coinbase" property, which
 
 You can use `decoderawtransaction` rpc or decode manually to get detail of the coinbase tx.
 
-There are some vout in the coinbase, first is reward output. output of coinbase-vout(after contract fork height)
+There are some vouts in the coinbase. First is reward output. Second is the rootstatehash output (after contract fork height). And the third (if exists) is witness commitment output (if parameter `{"rules":["segwit"]}` passed).
 
-eg.
+example of the rootstatehash output:
 ```
 {
       "value": 0.00000000,
