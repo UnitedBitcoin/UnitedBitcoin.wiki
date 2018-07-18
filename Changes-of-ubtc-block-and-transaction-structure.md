@@ -183,7 +183,8 @@ vout: [
 {
   value: 0,
   scriptPubKey: [rootstatehash(string chars array), OP_ROOT_STATE_HASH(0xf9)]
-}
+},
+ ... some other outputs
 ]
 ```
 
