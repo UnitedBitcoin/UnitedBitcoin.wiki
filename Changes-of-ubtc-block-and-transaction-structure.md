@@ -159,16 +159,18 @@ gasPrice's unit is ubtc satoshi, so it's a integer value.
 
 # getblocktemplate response
 
-getblocktemplate rpc is only be used in POW mining. 
+`getblocktemplate` rpc is only be used in POW mining.
 
-a property named of "coinbase" is added to response of `getblocktemplate` with format like:
+Three new properties named "coinbase", "default_root_state_hash" and "allow_contract" are added to response of `getblocktemplate` with format like:
 
 ```
 "coinbase": {
     "data": coinbase-tx-hex-string,
     "txid": tx-id,
     "hash": tx-hash
-  }
+  },
+"allow_contract": true when after contract-fork height,
+"default_root_state_hash": rootstatehash output script hex (simular to "default_witness_commitment")
 ```
 
 coinbase tx is in "coinbase" property of response from getblocktemplate, decoded tx structure looks like:
@@ -188,7 +190,7 @@ vout: [
 ]
 ```
 
-POW miner pool should construct the new coinbase tx by only replace the first tx output.
+If use this pregenerated coinbase tx, POW mining pool should replace the first tx output.
 
 # How to get coinbase and rootstatehash from block template
 
@@ -196,10 +198,12 @@ There are "default_root_state_hash" and "allow_contract" properties in response 
 
 ```
   "allow_contract": true when after contract-fork height,
-  "default_root_state_hash": rootstatehash hex string
+  "default_root_state_hash": rootstatehash output script hex (simular to "default_witness_commitment")
 ```
 
-There are a "coinbase" property in response of rpc getblocktemplate, with format like:
+If a POW pool generates the coinbase transaction by itself, it just need to add `default_root_state_hash` as the second output of the coinbase tx (simular to adding `default_witness_commitment`).
+
+And, there are a pregenerated coinbase transaction in "coinbase" property, which format like:
 
 ```
 "coinbase": {
