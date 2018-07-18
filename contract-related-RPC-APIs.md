@@ -198,3 +198,12 @@ call smart contract using current wallet's utxo, return signed transaction hex
 args:
     caller_address(string), contract_address(string), api_name(string), api_arg(string), gas_limit(int), gas_price(int, ubtc Satoshi), fee(decimal, UBTC)
 ```
+
+* getcoinbase
+
+construct new coinbase tx by scriptPubKeyIn and coinbase tx from getblocktemplate
+
+```
+args:
+    scriptPubKeyIn-hex(string), coinbase-tx-hex(string)
+```
