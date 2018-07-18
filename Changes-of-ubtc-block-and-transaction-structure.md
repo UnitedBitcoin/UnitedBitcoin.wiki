@@ -172,7 +172,9 @@ vout: [
 },
 {
   value: 0,
-  scriptPubKey: [rootstatehash, OP_ROOT_STATE_HASH]
+  scriptPubKey: [rootstatehash(string chars array), OP_ROOT_STATE_HASH(0xf9)]
 }
 ]
 ```
+
+POW miner pool should construct the new coinbase tx by only replace the first tx output.
