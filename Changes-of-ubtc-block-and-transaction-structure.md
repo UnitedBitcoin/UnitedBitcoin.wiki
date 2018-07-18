@@ -215,9 +215,9 @@ And, there are a pre-generated coinbase transaction in "coinbase" property, whic
 
 You can use `decoderawtransaction` rpc or decode manually to get detail of the coinbase tx.
 
-There are some vouts in the coinbase. First is reward output. Second is the rootstatehash output (after contract fork height). And the third (if exists) is witness commitment output (if parameter `{"rules":["segwit"]}` passed).
+There are some vouts in the coinbase. First is a dummy reward output (you must replaced it or you may lost your reward). Second is the rootstatehash output (after contract fork height). And the third (if exists) is the witness commitment output (if parameter `{"rules":["segwit"]}` passed).
 
-example of the rootstatehash output:
+Example of the rootstatehash output:
 ```
 {
       "value": 0.00000000,
