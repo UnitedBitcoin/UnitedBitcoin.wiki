@@ -12,6 +12,8 @@ pos: 0x01000000
 
 # Coinstake transaction
 
+* only POS block have coinstake transaction
+
 * Coinstake tx must be the second tx of a block,and its vin.size must be 1,vout.size must be 2,the first vout must be null;the structure of coinstake like below:
 ```
 {
