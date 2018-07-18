@@ -189,3 +189,36 @@ vout: [
 ```
 
 POW miner pool should construct the new coinbase tx by only replace the first tx output.
+
+# How to get root_state_hash from block template
+
+There are a "coinbase" property in response of rpc getblocktemplate, with format like:
+
+```
+"coinbase": {
+    "data": coinbase-tx-hex-string,
+    "txid": tx-id,
+    "hash": tx-hash
+  }
+```
+
+You can use `decoderawtransaction` or decode manually to get detail of the coinbase tx.
+
+There are some vout in the coinbase, first is reward output. output of coinbase-vout(after contract fork height)
+
+eg.
+```
+{
+      "value": 0.00000000,
+      "n": 1,
+      "scriptPubKey": {
+        "asm": "63643337386238613335653764623466356636343562303833396130373635613661326637613064343338663565626432653638663036323633313832333034 OP_ROOT_STATE_HASH",
+        "hex": "4063643337386238613335653764623466356636343562303833396130373635613661326637613064343338663565626432653638663036323633313832333034f9",
+        "type": "root_state_hash"
+      }
+    }
+```
+
+and some other outputs(because of witness).
+
+You can find rootstatehash vout above with type "root_state_hash", and the rootstatehash value is the vout-script except for the ending byte 0xf9
