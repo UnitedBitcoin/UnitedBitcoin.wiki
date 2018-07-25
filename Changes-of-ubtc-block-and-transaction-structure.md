@@ -208,6 +208,8 @@ There are "default_root_state_hash" and "allow_contract" properties in response 
 
 If a POW pool generates the coinbase transaction by itself, it just need to add `default_root_state_hash` as the second output of its coinbase tx (simular to adding `default_witness_commitment`).
 
+Notice: the length of `default_root_state_hash` is not fixed, it may be 66 bytes (132 hex characters: "......f9") or 2 bytes (4 hex characters: "00f9", means empty root state hash).
+
 And, there are a pre-generated coinbase transaction in "coinbase" property, which format like:
 
 ```
