@@ -34,6 +34,7 @@ You can refer to link [How-to-build-ubtc-contract-local-testnet](https://github.
 ./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.251.64.171:18333 add
 ./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 13.209.29.62:18333 add
 ./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 18.182.0.202:18333 add
+./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 addnode 132.232.11.13:18333 add
 ``` 
 * Wait some minutes to sync chain data from the ubtc testnet. and you can `./ubc-cli-test -rpcuser=user -rpcpassword=password -rpcport=60000 getblockcount` to the the current block count of you node
 * Now you joined the testnet of ubtc successfully.
