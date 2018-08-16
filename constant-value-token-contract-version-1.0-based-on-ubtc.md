@@ -10,7 +10,7 @@ Constant value token contract need to have somed fixed-name apis, and some fixed
 * Locked(lockAmount)
 * Unlocked("from_address,lockedAmount")
 * Approved(json string of {from: authorizerAddress, spender: spenderAddress, amount: amount})
-* Transfer(json string of {from: fromAddress, to: toAddress, amount: transfer amount})
+* Transfer(json string of {from: fromAddress, to: toAddress, amount: transfer amount, memo: memo string})
 * Inited(totalSupply)
 * Minted(newTotalSupply)
 * Destroyed(newTotalSupply)
