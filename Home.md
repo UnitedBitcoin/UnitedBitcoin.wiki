@@ -15,4 +15,6 @@ Having said that, Bitcoin has the advantages of being globally recognized for th
 
 * [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-public-beta-testnet-guideline](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-public-beta-testnet-guideline)
 
+* [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-guideline](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/ubtc-with-smart-contract-feature-guideline)
+
 * [https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/UnitedBitcoin-Smart-Contract](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/UnitedBitcoin-Smart-Contract)
