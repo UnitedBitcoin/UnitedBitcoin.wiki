@@ -19,3 +19,5 @@ steps to create contract in ubtc electrum:
 
 steps to add contract to ubtc electrum and invoke contract in ubtc electrum are similar to the above steps.
 ```
+
+* if you want to create/invoke contract by ubtc rpc, you can refer to this link: [contract-related-RPC-APIs](https://github.com/UnitedBitcoin/UnitedBitcoin/wiki/contract-related-RPC-APIs)
